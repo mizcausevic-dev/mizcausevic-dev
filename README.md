@@ -25,11 +25,10 @@ roles.** East Coast US, remote friendly.
 
 Selected public source repos, linked directly:
 
-- **Protocols and specs:** [Protocol Suite](https://github.com/mizcausevic-dev/kinetic-gain-protocol-suite) · [Docs Hub](https://github.com/mizcausevic-dev/kinetic-gain-docs-hub) · [AEO Protocol](https://github.com/mizcausevic-dev/aeo-protocol-spec) · [Agent Cards](https://github.com/mizcausevic-dev/agent-cards-spec) · [MCP Tool Card](https://github.com/mizcausevic-dev/mcp-tool-card-spec) · [AI Tutor Card](https://github.com/mizcausevic-dev/ai-tutor-card-spec)
-- **MCP and evidence:** [Unified MCP server](https://github.com/mizcausevic-dev/mcp-kinetic-gain) · [Permission Broker](https://github.com/mizcausevic-dev/mcp-permission-broker) · [Audit Stream](https://github.com/mizcausevic-dev/audit-stream-py) · [Embedded runtime](https://github.com/mizcausevic-dev/kinetic-gain-embedded) · [Reliability Toolkit](https://github.com/mizcausevic-dev/mcp-reliability-toolkit) · [Decision Intelligence](https://github.com/mizcausevic-dev/mcp-decision-intelligence)
-- **Integrations and operator tools:** [AEO TypeScript SDK](https://github.com/mizcausevic-dev/aeo-sdk-typescript) · [MCP AEO server](https://github.com/mizcausevic-dev/mcp-aeo-server) · [MCP AI Tutor](https://github.com/mizcausevic-dev/mcp-ai-tutor) · [Operator Console](https://github.com/mizcausevic-dev/kinetic-gain-operator-console) · [Governance Dashboard](https://github.com/mizcausevic-dev/kg-governance-dashboard) · [Flightdeck](https://github.com/mizcausevic-dev/kinetic-flightdeck)
-- **Applied systems:** [RAG Sentinel](https://github.com/mizcausevic-dev/rag-sentinel) · [Policy Lab](https://github.com/mizcausevic-dev/mcp-policy-lab) · [Redaction Gateway](https://github.com/mizcausevic-dev/llm-redaction-gateway) · [Compliance Ledger](https://github.com/mizcausevic-dev/compliance-event-ledger) · [Portfolio Command Center](https://github.com/mizcausevic-dev/portfolio-command-center)
-- **Aerospace Suite drafts:** [ML assurance card](https://github.com/mizcausevic-dev/aviation-ml-assurance-card-spec) · [MRO AI sign-off card](https://github.com/mizcausevic-dev/mro-ai-signoff-card-spec) · [Dataset provenance](https://github.com/mizcausevic-dev/aero-dataset-provenance-rs) · [Assurance crosswalk](https://github.com/mizcausevic-dev/aero-assurance-crosswalk) · [Fleet PR gate](https://github.com/mizcausevic-dev/aviation-ml-card-fleet-summary-action)
+- **Protocols and specs:** [AEO Protocol](https://github.com/mizcausevic-dev/aeo-protocol-spec) · [Agent Cards](https://github.com/mizcausevic-dev/agent-cards-spec)
+- **MCP and evidence:** [Unified MCP server](https://github.com/mizcausevic-dev/mcp-kinetic-gain)
+- **Applied systems:** [RAG Sentinel](https://github.com/mizcausevic-dev/rag-sentinel) · [Policy Lab](https://github.com/mizcausevic-dev/mcp-policy-lab) · [Redaction Gateway](https://github.com/mizcausevic-dev/llm-redaction-gateway) · [Portfolio Command Center](https://github.com/mizcausevic-dev/portfolio-command-center)
+- **Aerospace Suite drafts:** [Assurance crosswalk](https://github.com/mizcausevic-dev/aero-assurance-crosswalk)
 
 [Browse every public repository in the dated A–Z index](docs/REPOSITORIES.md), including archived work.
 That account-wide index is broader than the curated Kinetic Gain estate; private repos are excluded.
@@ -134,7 +133,7 @@ Claims on this page are meant to be checkable in about a minute.
   [official Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mizcausevic-dev%2Fmcp-kinetic-gain/versions/latest).
 - **The tests are runnable.** Clone [mcp-kinetic-gain](https://github.com/mizcausevic-dev/mcp-kinetic-gain),
   then run `npm ci` and `npm test`; check its current CI result before relying on a release.
-- **The specs are real.** Each is a public repo with a JSON Schema and test vectors.
+- **The specs are real.** Every one is listed at [suite.kineticgain.com](https://suite.kineticgain.com); some of the source repos are private.
 - **The disclosures are live.** Any Kinetic Gain domain serves its own `/.well-known/` documents.
 - **The numbers reconcile.** The estate block above is generated, not typed.
 
