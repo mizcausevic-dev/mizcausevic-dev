@@ -36,10 +36,10 @@ That account-wide index is broader than the curated Kinetic Gain estate; private
 ## mcp-kinetic-gain
 
 One stdio MCP server for all 12 Kinetic Gain Protocol Suite specs, with 75 callable validation,
-inspection and workflow tools. **Published v0.14.0 on npm and the official MCP Registry; AGPL-3.0.**
+inspection and workflow tools. **Published v0.15.0 on npm and the official MCP Registry; AGPL-3.0.**
 
 ```bash
-npx -y mcp-kinetic-gain@0.14.0 validate <files...>
+npx -y mcp-kinetic-gain@0.15.0 validate <files...>
 ```
 
 Claude Desktop, one entry:
@@ -49,7 +49,7 @@ Claude Desktop, one entry:
   "mcpServers": {
     "kinetic-gain": {
       "command": "npx",
-      "args": ["-y", "mcp-kinetic-gain@0.14.0"]
+      "args": ["-y", "mcp-kinetic-gain@0.15.0"]
     }
   }
 }
@@ -69,7 +69,7 @@ reject remote plaintext, and fail closed on malformed requests or responses. The
 server remains a local preview, not a buyer-authorized enforcement point. A signed Decision Card
 gate for one private HTTP tool is [under review](https://github.com/mizcausevic-dev/mcp-kinetic-gain/pull/48)
 and is **not** in the [published npm package](https://www.npmjs.com/package/mcp-kinetic-gain)
-or [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mizcausevic-dev%2Fmcp-kinetic-gain/versions/0.14.0).
+or [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mizcausevic-dev%2Fmcp-kinetic-gain/versions/0.15.0).
 The aerospace tools are [under review in the same server](https://github.com/mizcausevic-dev/mcp-kinetic-gain/pull/51),
 not in the published package.
 
