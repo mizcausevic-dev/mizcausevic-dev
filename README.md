@@ -110,7 +110,7 @@ Where a repo has a `SECURITY.md`, that is where the scoped, checkable version of
 | AI Safety & Adversarial Testing | 13 |
 | Developer Experience & Platform Engineering | 3 |
 
-> Counts are platform cluster sizes; a repo may belong to several platforms, so they sum to 321 membership-slots.
+> Counts come from a hand-kept list dated 7 June 2026 that includes private repos; a repo may belong to several platforms, so they sum to 321 membership-slots.
 <!-- END GENERATED estate-block -->
 
 Browse the [complete public repository index](docs/REPOSITORIES.md), including archived projects,
