@@ -64,7 +64,7 @@ jobs:
               f"| Named platform | Repos |\n"
               f"|---|---|\n"
               f"{rows}\n\n"
-              f"> Counts are platform cluster sizes; a repo may belong to several platforms, "
+              f"> Counts come from a hand-kept list dated 7 June 2026 that includes private repos; a repo may belong to several platforms, "
               f"so they sum to {membership_sum} membership-slots."
           )
 
