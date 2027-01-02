@@ -34,11 +34,11 @@ That account-wide index is broader than the curated Kinetic Gain estate; private
 
 ## mcp-kinetic-gain
 
-One stdio MCP server for all 12 Kinetic Gain Protocol Suite specs, with 75 callable validation,
-inspection and workflow tools. **Published v0.18.0 on npm and the official MCP Registry; AGPL-3.0.**
+One stdio MCP server for all 12 Kinetic Gain Protocol Suite specs, with 78 callable validation,
+inspection and workflow tools. **Published v0.19.0 on npm and the official MCP Registry; AGPL-3.0.**
 
 ```bash
-npx -y mcp-kinetic-gain@0.18.0 validate <files...>
+npx -y mcp-kinetic-gain@0.19.0 validate <files...>
 ```
 
 Claude Desktop, one entry:
@@ -48,18 +48,20 @@ Claude Desktop, one entry:
   "mcpServers": {
     "kinetic-gain": {
       "command": "npx",
-      "args": ["-y", "mcp-kinetic-gain@0.18.0"]
+      "args": ["-y", "mcp-kinetic-gain@0.19.0"]
     }
   }
 }
 ```
 
-Three tools that show the shape of it:
+Examples that show the shape of it:
 
 - `aup_check_compliance` compares eight disclosed fields in a Classroom AI AUP and Student AI Disclosure;
   its result is not a live authorization grant.
 - `decision_card_validate` checks an AI Procurement Decision Card's schema and conditional rules;
   validation does not authorize a tool call.
+- `site_security_check` checks a website's public security settings, such as HTTPS and headers; it is not a
+  penetration test. `site_search_check` does the same for search engines and AI crawlers.
 - `defensetech_vault_resolve_3axis` previews the most restrictive vault policy from supplied CUI,
   export-control and foreign-person inputs; it does not verify those inputs.
 
