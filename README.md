@@ -35,10 +35,10 @@ That account-wide index is broader than the curated Kinetic Gain estate; private
 ## mcp-kinetic-gain
 
 One stdio MCP server for all 12 Kinetic Gain Protocol Suite specs, with 78 callable validation,
-inspection and workflow tools. **Published v0.20.0 on npm and the official MCP Registry; AGPL-3.0.**
+inspection and workflow tools. **Published v0.20.1 on npm and the official MCP Registry; AGPL-3.0.**
 
 ```bash
-npx -y mcp-kinetic-gain@0.20.0 validate <files...>
+npx -y mcp-kinetic-gain@0.20.1 validate <files...>
 ```
 
 Needs Node.js 22.19 or newer. Claude Desktop, one entry:
@@ -48,7 +48,7 @@ Needs Node.js 22.19 or newer. Claude Desktop, one entry:
   "mcpServers": {
     "kinetic-gain": {
       "command": "npx",
-      "args": ["-y", "mcp-kinetic-gain@0.20.0"]
+      "args": ["-y", "mcp-kinetic-gain@0.20.1"]
     }
   }
 }
