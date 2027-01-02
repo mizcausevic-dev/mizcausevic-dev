@@ -88,7 +88,7 @@ Where a repo has a `SECURITY.md`, that is where the scoped, checkable version of
 <!-- GENERATED from canonical.json — do not hand-edit -->
 ### Kinetic Gain estate
 
-17 named platforms · 107 live properties · 17 open specs · 17 verticals
+17 named platforms · 17 specs · 17 verticals
 
 | Named platform | Repos |
 |---|---|
