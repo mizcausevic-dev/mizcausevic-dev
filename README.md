@@ -80,7 +80,7 @@ Vertical reference implementations ship with **synthetic fixtures only**. No PHI
 no real claimant data. Tools report **conformance** against a JSON Schema, which is a structural check,
 not a legal opinion.
 
-Every repo carries its own `SECURITY.md`. That is where the scoped, checkable version of any claim lives.
+Where a repo has a `SECURITY.md`, that is where the scoped, checkable version of its claims lives.
 
 ## The Kinetic Gain estate
 
@@ -117,8 +117,8 @@ Browse the [complete public repository index](docs/REPOSITORIES.md), including a
 or use GitHub's [live repository list](https://github.com/mizcausevic-dev?tab=repositories).
 The index is account-wide; the platform counts above are overlapping curated memberships.
 
-Those figures regenerate from `kinetic-gain-canonical.json` every six hours. They are cluster sizes,
-not a repo total, because one repo can belong to several platforms. The raw public-repo count is
+Those figures are copied from `kinetic-gain-canonical.json` every six hours; that file is updated by hand.
+Platform counts are cluster sizes, not a repo total, because one repo can belong to several platforms. The raw public-repo count is
 deliberately not a headline here: it drifts, and a wrong number costs more than a missing one.
 
 ## Proof you can run
@@ -130,8 +130,10 @@ Claims on this page are meant to be checkable in about a minute.
 - **The tests are runnable.** Clone [mcp-kinetic-gain](https://github.com/mizcausevic-dev/mcp-kinetic-gain),
   then run `npm ci` and `npm test`; check its current CI result before relying on a release.
 - **The specs are real.** Every one is listed at [suite.kineticgain.com](https://suite.kineticgain.com); some of the source repos are private.
-- **The disclosures are live.** Any Kinetic Gain domain serves its own `/.well-known/` documents.
-- **The numbers reconcile.** The estate block above is generated, not typed.
+- **The disclosures are live.** kineticgain.com serves its own, such as
+  [aeo.json](https://kineticgain.com/.well-known/aeo.json) and [security.txt](https://kineticgain.com/.well-known/security.txt).
+- **The numbers have a source.** The estate block above is copied from
+  [one public file](https://kineticgain.com/kinetic-gain-canonical.json).
 
 <!-- BEGIN GENERATED security-stats-inline — content sourced from generated/security-stats-inline.md in kineticgain-com-apex; do not hand-edit between markers -->
 <!-- GENERATED from canonical.json — do not hand-edit -->
