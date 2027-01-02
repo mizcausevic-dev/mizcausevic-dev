@@ -9,17 +9,16 @@ Background across IBM, CyberArk, Alteryx, Digital.ai and Gryphon.ai, in platform
 roles.** East Coast US, remote friendly.
 [LinkedIn](https://www.linkedin.com/in/mirzacausevic/) · [kineticgain.com](https://kineticgain.com)
 
-<!-- INTERNAL NOTE, does not render on the profile page.
-     Two gaps a hiring manager will look for that this file cannot honestly assert yet:
+## Search and security
 
-     1. LEADERSHIP EVIDENCE. A six-lens fleet review grepped the previous 13,000-word version and
-        found ZERO occurrences of: mentor, engineers, stakeholder, roadmap, on-call, hired, P&L.
-        For a Director or VP screen that reads as a very high-leverage IC who has not yet led.
-        Add two or three concrete lines to Background: team size led, what you owned, one outcome.
+Two lines of work that meet where an AI system has to decide whether to trust a page.
 
-     2. YEARS OF EXPERIENCE. The old README said "~30 years" while the role brief says "20+".
-        A screener who cross-checks distrusts every other number on the page once two disagree.
-        Deliberately omitted here rather than guessed. Pick one and state it. -->
+| Search: SEO, AEO and GEO | Security and identity |
+|---|---|
+| [AEO Protocol](https://github.com/mizcausevic-dev/aeo-protocol-spec): draft spec for what a site declares about itself | [prompt-injection-bench](https://github.com/mizcausevic-dev/prompt-injection-bench): 30 synthetic test cases in 10 categories, with a Python harness |
+| [aeo-sdk-go](https://github.com/mizcausevic-dev/aeo-sdk-go) and [aeo-linter](https://github.com/mizcausevic-dev/aeo-linter): Go SDK and Rust CLI for those declarations | [llm-redaction-gateway](https://github.com/mizcausevic-dev/llm-redaction-gateway): redacts personal data and secrets in LLM API calls |
+| [northline-audit](https://github.com/mizcausevic-dev/northline-audit): SEO crawl audits with a separate crawler worker | [cyberark-privilege-drift-ledger](https://github.com/mizcausevic-dev/cyberark-privilege-drift-ledger): scores privileged-access drift |
+| [edge-redirect-manager](https://github.com/mizcausevic-dev/edge-redirect-manager): large redirect maps and site migrations | [webflow-webhook-router](https://github.com/mizcausevic-dev/webflow-webhook-router): signed webhooks with replay protection |
 
 ## Explore the repositories
 
@@ -36,10 +35,10 @@ That account-wide index is broader than the curated Kinetic Gain estate; private
 ## mcp-kinetic-gain
 
 One stdio MCP server for all 12 Kinetic Gain Protocol Suite specs, with 75 callable validation,
-inspection and workflow tools. **Published v0.17.0 on npm and the official MCP Registry; AGPL-3.0.**
+inspection and workflow tools. **Published v0.18.0 on npm and the official MCP Registry; AGPL-3.0.**
 
 ```bash
-npx -y mcp-kinetic-gain@0.17.0 validate <files...>
+npx -y mcp-kinetic-gain@0.18.0 validate <files...>
 ```
 
 Claude Desktop, one entry:
@@ -49,7 +48,7 @@ Claude Desktop, one entry:
   "mcpServers": {
     "kinetic-gain": {
       "command": "npx",
-      "args": ["-y", "mcp-kinetic-gain@0.17.0"]
+      "args": ["-y", "mcp-kinetic-gain@0.18.0"]
     }
   }
 }
@@ -64,14 +63,9 @@ Three tools that show the shape of it:
 - `defensetech_vault_resolve_3axis` previews the most restrictive vault policy from supplied CUI,
   export-control and foreign-person inputs; it does not verify those inputs.
 
-Version 0.10.0 hardens the optional live audit tools: they require a configured bearer token,
-reject remote plaintext, and fail closed on malformed requests or responses. The default stdio
-server remains a local preview, not a buyer-authorized enforcement point. A signed Decision Card
-gate for one private HTTP tool is [under review](https://github.com/mizcausevic-dev/mcp-kinetic-gain/pull/48)
-and is **not** in the [published npm package](https://www.npmjs.com/package/mcp-kinetic-gain)
-or [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mizcausevic-dev%2Fmcp-kinetic-gain/versions/0.17.0).
-The aerospace tools are [under review in the same server](https://github.com/mizcausevic-dev/mcp-kinetic-gain/pull/51),
-not in the published package.
+The optional live audit tools require a configured bearer token, reject remote plaintext, and fail
+closed on malformed requests or responses. The server runs locally over stdio. It checks documents;
+it does not enforce a policy on other tools.
 
 ## What this is, and what it is not
 
